@@ -6,11 +6,11 @@
 
 ## 详细文章
 
- **1.把 AI 当工程成员：我如何搭出一套可复用的 AI Coding 工程化流水线**
+ **1.把 AI 当工程成员：我如何搭出一套可复用的 AI Coding 工程化流水线-By公众号：白菜与风AI**
 
 https://mp.weixin.qq.com/s/GcxnzsFcrNl-SxXU4qHrYw
 
- **2.把 AI当项目成员(落地版)：AI Coding项目资产模板公开-可参考使用** 
+ **2.把 AI当项目成员(落地版)：AI Coding项目资产模板公开-可参考使用-By公众号：白菜与风AI** 
 
 https://mp.weixin.qq.com/s/xgkX0qHpuKiOGtG9fngreA
 
