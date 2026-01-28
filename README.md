@@ -4,6 +4,14 @@
 
 在你的项目根目录中创建这个`AIproperty`对应目录，然后根据的项目来维护这个项目的AI资产。
 
+## 介绍详细文章
+
+ **把 AI 当工程成员：我如何搭出一套可复用的 AI Coding 工程化流水线** 
+https://mp.weixin.qq.com/s/GcxnzsFcrNl-SxXU4qHrYw
+
+ **把 AI当项目成员(落地版)：AI Coding项目资产模板公开-可参考使用** 
+https://mp.weixin.qq.com/s/xgkX0qHpuKiOGtG9fngreA
+
 在此之前，有以下要求：
 1. 你是一个参与过项目开发的人员，有一定的经验，对你自己的项目比较熟悉。
 2. 你使用过Codex CC GeminiCLI 这种类似的AI命令行式编程工具，了解它们Agents.md的基础使用。
