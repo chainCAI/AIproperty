@@ -4,12 +4,14 @@
 
 在你的项目根目录中创建这个`AIproperty`对应目录，然后根据的项目来维护这个项目的AI资产。
 
-## 介绍详细文章
+## 详细文章
 
- **把 AI 当工程成员：我如何搭出一套可复用的 AI Coding 工程化流水线** 
+ **1.把 AI 当工程成员：我如何搭出一套可复用的 AI Coding 工程化流水线**
+
 https://mp.weixin.qq.com/s/GcxnzsFcrNl-SxXU4qHrYw
 
- **把 AI当项目成员(落地版)：AI Coding项目资产模板公开-可参考使用** 
+ **2.把 AI当项目成员(落地版)：AI Coding项目资产模板公开-可参考使用** 
+
 https://mp.weixin.qq.com/s/xgkX0qHpuKiOGtG9fngreA
 
 在此之前，有以下要求：
