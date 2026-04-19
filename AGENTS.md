@@ -103,3 +103,5 @@ AI进入实现阶段必须满足以下任意条件：
 - 测试/回归：`AIproperty/rules/TEST_PLAYBOOK.md`
 - 固定交付物清单：`AIproperty/rules/ONE_SHOT.md`
 - 常见坑：`AIproperty/rules/ANTI_PATTERNS.md`
+- 接口测试工具：`AIproperty/cli/test/TEST_TOOLS.md`
+- Git 提交规范：`AIproperty/cli/git/GIT_COMMIT.md`

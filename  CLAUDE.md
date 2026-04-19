@@ -1,0 +1,1 @@
+CLAUDE.md和./AGENTS.md内容一样
